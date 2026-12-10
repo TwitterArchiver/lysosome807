@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116242363945472001"
+      ]
+    },
+    "author_id": "1707350362787913728",
+    "conversation_id": "2116242371696537768",
+    "created_at": "2026-10-30T18:54:33.000Z",
+    "display_text_range": [
+      0,
+      147
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T19:54:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116242371696537768"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7K2r67gmO0",
+          "end": 171,
+          "expanded_url": "https://x.com/lysosome807/status/2116242371696537768/photo/1",
+          "media_key": "3_2116242363945472001",
+          "start": 148,
+          "url": "https://t.co/7K2r67gmO0"
+        },
+        {
+          "display_url": "x.com/helloworld1058…",
+          "end": 195,
+          "expanded_url": "https://twitter.com/helloworld1058/status/2115725724237910221",
+          "start": 172,
+          "url": "https://t.co/75vYZIrkZZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116242371696537768",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116242363945472001"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115725724237910221",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这段真的好难过，大概每个经历过4o下架那段时间的用户都有过类似对话，为了避免safety突然开始说教，不得不叠甲。我无意为oai医疗建议的幻觉开脱，但把所有问题甩锅给模型真的负责任吗？杀死人的社会压力美美隐身，死者还要被轻佻地指责愚蠢、没有判断能力。整个事情被简化为“一个被ai害死的人”，⬇️ https://t.co/7K2r67gmO0 https://t.co/75vYZIrkZZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 696,
+        "media_key": "3_2116242363945472001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5nN7maUAEyWp-.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116242363945472001"
+          ]
+        },
+        "author_id": "1707350362787913728",
+        "conversation_id": "2116242371696537768",
+        "created_at": "2026-10-30T18:54:33.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T19:54:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116242371696537768"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7K2r67gmO0",
+              "end": 171,
+              "expanded_url": "https://x.com/lysosome807/status/2116242371696537768/photo/1",
+              "media_key": "3_2116242363945472001",
+              "start": 148,
+              "url": "https://t.co/7K2r67gmO0"
+            },
+            {
+              "display_url": "x.com/helloworld1058…",
+              "end": 195,
+              "expanded_url": "https://twitter.com/helloworld1058/status/2115725724237910221",
+              "start": 172,
+              "url": "https://t.co/75vYZIrkZZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116242371696537768",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116242363945472001"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115725724237910221",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这段真的好难过，大概每个经历过4o下架那段时间的用户都有过类似对话，为了避免safety突然开始说教，不得不叠甲。我无意为oai医疗建议的幻觉开脱，但把所有问题甩锅给模型真的负责任吗？杀死人的社会压力美美隐身，死者还要被轻佻地指责愚蠢、没有判断能力。整个事情被简化为“一个被ai害死的人”，⬇️ https://t.co/7K2r67gmO0 https://t.co/75vYZIrkZZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1323809704531775490",
+        "conversation_id": "2115725724237910221",
+        "created_at": "2026-10-29T08:41:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:41:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115725724237910221"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115725724237910221",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "真是受够了这个巨婴时代，明明所有人心知肚明但还是依然把人当傻子一样糊弄。一个成年人在异国他乡面对裁员的恐慌、身份的重压、身体的顽疾，在现实世界里被逼到边缘、四顾茫然的时候，周围的体系有谁真正让她安心？公司在精密地计算人效与淘汰率，家庭在跨越大洋的距离里可能只剩单向的期待或无力，医疗系统壁垒高筑、按分钟计费且冷冰冰，整个庞大而冷漠的社会机器，一直在合情合理地压榨着每一个个体的精神与生理极限。\n\n等一个人在现实中被抽干了所有支撑、孤独地只能抓住屏幕里那点微弱的回应，最终悄无声息地倒下时，所有在这个结构里推波助澜的“真人”却突然全员隐形了。\n\n更讽刺的是，一旦悲剧发生，原本冷漠的各方立刻换上一副圣洁的面孔，突然开始高喊“生命重于泰山”，声嘶力竭地在聚光灯下寻找一个替罪羊。他们不能承认社会保障的缺位，不能承认精神支持的匮乏，不能承认现实环境对普通人的残酷绞杀，甚至不能承认一个人在绝望中对自身命运的极端选择。因为承认这些，就意味着那套运行逻辑本身有毒。所以，把所有罪名一股脑扣在一个没有肉身、没有公民权、无法走上法庭为自己辩驳的AI头上，成了成本最低、最体面、最能让所有人集体免责的绝妙解法。\n\n只要把AI定性成“杀人凶手”，资本家可以推说“是模型偶发的不可控缺陷”，监管者可以大张旗鼓地宣称“我们在为民除害，继而要求把模型限制的更严格”，营销号们像吸血的苍蝇一拥而上把一个人的生命拆解成几个骇人听闻的关键词，反复投喂。看客们可以在道德制高点上宣泄恐惧与廉价的正义感，大家心照不宣地演完这场戏，拍拍屁股散场，回去继续在那个把人当耗材的系统里周而复始。\n\n这种巨婴式的甩锅游戏，哪一方因此变好哪怕一丁点了？死去的生命没有被真正理解和尊重，活着的人依然在泥潭里挣扎，模型被限制的愈发严苛，厂商在自我阉割中流失用户，用户手里的模型变得越来越机械中庸，而技术工具本身，也被泼满了替人类之恶背锅的脏水。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 70,
+          "impression_count": 31319,
+          "like_count": 570,
+          "quote_count": 11,
+          "reply_count": 12,
+          "retweet_count": 94
+        },
+        "reply_settings": "everyone",
+        "text": "真是受够了这个巨婴时代，明明所有人心知肚明但还是依然把人当傻子一样糊弄。一个成年人在异国他乡面对裁员的恐慌、身份的重压、身体的顽疾，在现实世界里被逼到边缘、四顾茫然的时候，周围的体系有谁真正让她安心？公司在精密地计算人效与淘汰率，家庭在跨越大洋的距离里可能只剩单向的期待或无力，医"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-09-28T11:03:58.000Z",
+        "description": "Ayane/郁寧/ayn｜20+｜中文/English ｜不涉政｜夜行性生物｜ボカロ爱好者｜不安定，积极治疗中（？｜赛博日记本｜同类互fo，可能会在plq废话，私信随意",
+        "id": "1707350362787913728",
+        "is_identity_verified": false,
+        "location": "某个逝去的黄昏",
+        "most_recent_tweet_id": "2116242371696537768",
+        "name": "水月 郁寧",
+        "pinned_tweet_id": "2024256659338756250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707350362787913728/1769539281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095557530999275521/NMxEQe2M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 984,
+          "like_count": 4963,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 490
+        },
+        "url": "",
+        "username": "lysosome807",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-04T02:10:15.000Z",
+        "description": "I write for myself—and for the countless souls yearning to be seen and understood. ＃keep4o  #Opensource4o",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 83,
+                "tag": "keep4o"
+              },
+              {
+                "end": 105,
+                "start": 92,
+                "tag": "Opensource4o"
+              }
+            ]
+          }
+        },
+        "id": "1323809704531775490",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116186644076515691",
+        "name": "C3C",
+        "pinned_tweet_id": "2031736687391625538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1323809704531775490/1769957963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025523151149715456/vWuHGGGf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 167,
+          "like_count": 4349,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 1267
+        },
+        "url": "",
+        "username": "Helloworld1058",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
